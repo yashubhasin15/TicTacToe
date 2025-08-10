@@ -6,9 +6,9 @@ public class TicTacToeBoard implements Board{
     private static final int COLS = 3;
 
     public TicTacToeBoard(){
-        board= new char[3][3];
-        for(int i=0;i<3;i++){
-            for(int j=0;j<3;j++){
+        board= new char[ROWS][COLS];
+        for(int i=0;i<ROWS;i++){
+            for(int j=0;j<COLS;j++){
                 board[i][j]= '-';
             }
         }
@@ -25,8 +25,8 @@ public class TicTacToeBoard implements Board{
 
     @Override
     public void display(){
-        for(int i=0;i<3;i++){
-            for(int j=0;j<3;j++){
+        for(int i=0;i<ROWS;i++){
+            for(int j=0;j<COLS;j++){
                 System.out.print(board[i][j]);
             }
             System.out.println();
